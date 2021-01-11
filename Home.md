@@ -1,3 +1,3 @@
-# ### Привет, это Equilibrium Вики!
+# Привет, это Equilibrium Вики!
 
 
